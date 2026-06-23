@@ -1,0 +1,117 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.orbit {
+    animation: animationOrbit 20s infinite linear; 
+}
+
+.container{
+    width: 250px;
+    height: 250px;
+    text-align: center;
+    transform-style: preserve-3d;
+    animation: rotateCube 10s infinite linear;
+}
+
+.side{
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    transition: 0.6s;
+}
+
+#side-1{
+    background-color: aquamarine;
+    transform: rotateY(0deg) translateZ(125px);
+}
+
+#side-1:hover{
+    background-color: azure;
+    color: crimson;
+}
+
+#side-2{
+    background-color: darkgreen;
+    transform: rotateY(270deg) translateZ(125px);
+}
+
+#side-2:hover{
+    background-color: darkseagreen;
+    color: coral;
+}
+
+#side-3{
+    background-color: darkslateblue;
+    transform: rotateY(180deg) translateZ(125px);
+}
+
+#side-3:hover{
+    background-color: mediumslateblue;
+    color: greenyellow;
+}
+
+#side-4{
+    background-color: goldenrod;
+    transform: rotateY(90deg) translateZ(125px);
+}
+
+#side-4:hover{
+    background-color: khaki;
+    color: darkorchid;
+}
+
+#side-5{
+    background-color: cornflowerblue;
+    transform: rotateX(90deg) translateZ(125px);
+}
+
+#side-5:hover{
+    background-color: lightsteelblue;
+    color: mediumturquoise;
+}
+
+#side-6{
+    background-color: pink;
+    transform: rotateX(270deg) translateZ(125px);
+}
+
+#side-6:hover{
+    background-color: lavenderblush;
+    color: teal;
+}
+
+@keyframes rotateCube{
+    from{
+        transform: rotateX(0deg) rotateY(0deg);
+    }
+    to{
+        transform: rotateX(360deg) rotateY(720deg);
+    }
+}
+
+@keyframes animationOrbit {
+    0% {
+        transform: translateX(0px) translateY(-150px);
+    }
+    25% {
+        transform: translateX(300px) translateY(0px);
+    }
+    50% {
+        transform: translateX(0px) translateY(150px);
+    }
+    75% {
+        transform: translateX(-300px) translateY(0px);
+    }
+    100% {
+        transform: translateX(0px) translateY(-150px);
+    }
+}
